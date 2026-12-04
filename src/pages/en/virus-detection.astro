@@ -53,6 +53,97 @@ const breadcrumbLd = {
     </div>
   </section>
 
+  <section class="bg-white py-16">
+    <div class="container-site">
+      <div class="prose-sanshi max-w-3xl">
+        <h2 class="text-2xl font-bold">Separate detection, load and disease</h2>
+        <p>
+          A pathogen report contains at least three different kinds of information. <b>Detection</b> says whether the
+          target nucleic acid is present in the sample. <b>Load</b> is the strength of the signal, often expressed as a Ct
+          value or a relative quantity. <b>Disease</b> is a clinical judgement that combines signs, affected organs, age,
+          immune status and environment. Treating “positive” as “sick now”, or “negative” as “not infected”, collapses
+          three questions into one and usually produces the wrong decision.
+        </p>
+        <p>
+          This is why our reports retain the sample type, collection time and assay method. An oral-swab positive and a
+          cloacal-swab positive can mean different things in the same bird. A sample collected soon after antimicrobial
+          treatment can also suppress the signal below the limit of detection.
+        </p>
+
+        <h2 class="mt-10 text-2xl font-bold">Scenario: 72 hours after a training toss</h2>
+        <p>
+          A pigeon returns from a 300 km training toss. The next day it has watery droppings and reduced appetite; by day
+          three, two more birds in the same loft look dull. The dangerous move is to treat by symptom alone. The better
+          sequence is isolate, record, then choose the panel.
+        </p>
+        <div class="my-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+          <table class="table-base min-w-[680px]">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>First action</th>
+                <th>Why</th>
+                <th>Testing choice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-semibold">0–24 h</td>
+                <td>Isolate the affected bird; record droppings, appetite and behaviour; check training and mixing history</td>
+                <td>Stop transmission before the whole loft is exposed</td>
+                <td>Collect and hold samples; do not order every assay reflexively</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">24–48 h</td>
+                <td>Choose sample type: oral swab, cloacal swab or fresh droppings</td>
+                <td>The sample site changes the probability of detection</td>
+                <td>Prioritise pathogens that match the signs: Newcastle, adenovirus, Salmonella, Trichomonas and others</td>
+              </tr>
+              <tr>
+                <td class="font-semibold">48–72 h</td>
+                <td>Combine the report with signs and flock history; decide isolation scope</td>
+                <td>A positive result is evidence, not a treatment prescription</td>
+                <td>Re-sample or add a differential assay when the first result does not fit</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The point of the scenario is not to name a pathogen. It is the decision order: isolate and record first, choose
+          the sample second, interpret the result third. A long panel ordered before the clinical context produces a long
+          report that nobody can use well.
+        </p>
+
+        <h2 class="mt-10 text-2xl font-bold">Sanshi Bio's view: a panel is a decision tool</h2>
+        <p>
+          We prefer to design a panel around a decision, not around a catalogue. Pre-race screening cares about
+          transmissible risks that can affect a race; quarantine cares about latent infection and mixing risk; a flock
+          with unusual signs cares about the pathogens that best match those signs. Three contexts, three panels.
+        </p>
+        <p>
+          The most useful report is not the one with the most targets. It answers three practical questions: should this
+          bird be isolated now, what should be checked next, and when does a veterinarian need to take over? That is why
+          we keep sample type, timing, signs and re-test logic beside the result.
+        </p>
+
+        <h2 class="mt-10 text-2xl font-bold">Boundary</h2>
+        <p>
+          This page explains a testing and control framework; it is not a diagnosis or a medication instruction. A
+          positive result must be interpreted with clinical signs, flock history and veterinary judgement. Ct thresholds,
+          extraction efficiency and primer/probe design differ between laboratories, so a value from one lab cannot be
+          pasted into another lab's report. Testing does not replace isolation, biosecurity or vaccination, and it cannot
+          guarantee that a bird will not become ill.
+        </p>
+        <p>
+          Further reading:
+          <a href="/blog/false-negative-false-positive/">false negatives and false positives</a>,
+          <a href="/blog/test-report-interpretation/">reading a test report</a>,
+          <a href="/blog/pigeon-biosecurity-quarantine/">the three doors of loft biosecurity</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
   <section class="bg-slate-50 py-16">
     <div class="container-site">
       <div class="text-center">
