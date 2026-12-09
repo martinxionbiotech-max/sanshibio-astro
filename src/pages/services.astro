@@ -49,6 +49,13 @@ const breadcrumbLd = {
   ],
 };
 
+const priceSpecification = {
+  '@type': 'PriceSpecification',
+  priceCurrency: 'USD',
+  minPrice: 40,
+  maxPrice: 480,
+};
+
 const serviceJson = {
   '@context': 'https://schema.org',
   '@type': 'Service',
@@ -60,11 +67,11 @@ const serviceJson = {
     '@type': 'OfferCatalog',
     name: '赛鸽检测服务',
     itemListElement: [
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '赛鸽基因身份证（58 SNP 位点）' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'AB 鸽检测 / DNA 个体识别' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '亲子鉴定' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: '幼鸽性别鉴定' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'PCR 检测技术培训' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: '赛鸽基因身份证（58 SNP 位点）' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: 'AB 鸽检测 / DNA 个体识别' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: '亲子鉴定' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: '幼鸽性别鉴定' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: 'PCR 检测技术培训' } },
     ],
   },
 };

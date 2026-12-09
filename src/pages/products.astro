@@ -48,6 +48,13 @@ const reagentLines = [
   { name: '食品源性成分检测试剂盒', desc: '100+ 种食品真伪与过敏原检测试剂盒，覆盖大豆、花生、麸质等。', tag: '食品安全' },
 ];
 
+const priceSpecification = {
+  '@type': 'PriceSpecification',
+  priceCurrency: 'USD',
+  minPrice: 40,
+  maxPrice: 480,
+};
+
 const productLd = devices.map((d) => ({
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -68,6 +75,7 @@ const productLd = devices.map((d) => ({
   // 设备类为询价制（B2B，站内不公布价格）——不写 price
   offers: {
     '@type': 'Offer',
+    priceSpecification,
     '@id': `https://sanshibio.net/products/#offer-${d.sku}`,
     availability: 'https://schema.org/InStock',
     itemCondition: 'https://schema.org/NewCondition',

@@ -14,6 +14,13 @@ const services = [
   { icon: '🎓', name: 'PCR Training', points: ['For fanciers and equipment owners', 'Master the workflow, improve efficiency', 'Avoid operational errors'], desc: 'Sanshi Bio runs PCR testing training courses to help fanciers systematically master laboratory operations.' },
 ];
 
+const priceSpecification = {
+  '@type': 'PriceSpecification',
+  priceCurrency: 'USD',
+  minPrice: 40,
+  maxPrice: 480,
+};
+
 const serviceJson = {
   '@context': 'https://schema.org',
   '@type': 'Service',
@@ -25,11 +32,11 @@ const serviceJson = {
     '@type': 'OfferCatalog',
     name: 'Racing Pigeon Testing Services',
     itemListElement: [
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Pigeon Gene ID Card (58 SNP loci)' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'AB Pigeon / DNA Identification' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Paternity Test' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Young-bird Sexing' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'PCR Training' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: 'Pigeon Gene ID Card (58 SNP loci)' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: 'AB Pigeon / DNA Identification' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: 'Paternity Test' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: 'Young-bird Sexing' } },
+      { '@type': 'Offer', priceSpecification, itemOffered: { '@type': 'Service', name: 'PCR Training' } },
     ],
   },
 };

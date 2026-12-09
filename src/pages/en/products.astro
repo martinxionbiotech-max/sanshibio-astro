@@ -57,6 +57,13 @@ const breadcrumbLd = {
   ],
 };
 
+const priceSpecification = {
+  '@type': 'PriceSpecification',
+  priceCurrency: 'USD',
+  minPrice: 40,
+  maxPrice: 480,
+};
+
 const productLd = devices.map((d) => ({
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -76,6 +83,7 @@ const productLd = devices.map((d) => ({
   // Equipment is quote-based (B2B — no published price on site): no price field
   offers: {
     '@type': 'Offer',
+    priceSpecification,
     '@id': `https://sanshibio.net/en/products/#offer-${d.sku}`,
     availability: 'https://schema.org/InStock',
     itemCondition: 'https://schema.org/NewCondition',
